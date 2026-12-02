@@ -1,0 +1,123 @@
+body {
+    overflow-x: hidden;
+    color: #ffffff;
+    background: linear-gradient(45deg, #4f94a8, #155e4d, #010202);
+    margin: 0px;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+header {
+    background-image: url(../Pages/img/deadcells.webp);
+    background-size: cover;
+    width: auto;
+    height: 1000px;
+}
+
+#cor {
+    color: #ffffff;
+}
+
+
+#titulo {
+    margin: 0;
+    color: #0d1f2c;
+    padding: 12px;
+    font-size: 70px;
+    text-align: center  ;
+    position: sticky;
+    top: 0px;
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    position: sticky;
+    top: 0;
+    background: linear-gradient(45deg, #1d95b0, #193b3d, #000000);
+    
+}
+
+.links {
+    padding: 20px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 40px;
+    position: sticky;
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+h2 {
+    display: flex;
+    justify-content: left;
+    padding: 10px;
+    color: #00ffe1;
+    font-size: 40px;
+}
+
+ul {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+}
+
+li {
+    background: #2c4c65;
+    border-radius: 20px;
+    padding: 8px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#tabela {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 8px;
+    border-radius: 20px;
+    width: 100%;
+}
+
+.images {
+    width: 250px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.bolder {
+    font-weight: bolder;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+footer {
+    font-size: 18px;
+}
+
+.paragrafo {
+    display: flex;
+    justify-content: center;
+    font-size: 24px;
+}
+
+#texto_inicial {
+    display: flex;
+    justify-content: space-around;
+}

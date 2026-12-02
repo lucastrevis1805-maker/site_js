@@ -1,0 +1,64 @@
+body {
+    background: linear-gradient(45deg, #4f94a8, #155e4d, #010202);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f0f8ff;
+}
+
+header {
+    display: flex;
+    background: linear-gradient(45deg, #1d95b0, #193b3d, #000000);
+    justify-content: center;
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    width: auto;
+    height: 100px;
+}
+
+#botao {
+    width: 200px;
+    background-color: #1b4141;
+    color: #ffffff;
+}
+
+a {
+    display: flex;
+    justify-content: end;
+    text-decoration: none;
+    font-size: smaller;
+    color: #f0f8ff;
+}
+
+#esqueci_senha {
+    font-size: 10px;
+    justify-content: center;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+footer {
+    font-size: 10px;
+}
+
+#imagem_login {
+    display: flex;
+    width: 100px;
+    color: #bbf3f3;
+}
+
+input {
+    display: flex;
+    justify-content: center;
+    width: auto;
+    height: 20px;
+}
